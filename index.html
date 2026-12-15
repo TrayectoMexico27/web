@@ -8,6 +8,7 @@
   <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
+  <div id="progreso" aria-hidden="true"></div>
 
   <!-- ===== HEADER FIJO ===== -->
   <header class="header">
@@ -56,9 +57,11 @@
 
     <!-- ========== PANTALLA: INICIO ========== -->
     <section class="screen hero" id="inicio" data-screen="inicio">
+      <canvas id="red" aria-hidden="true"></canvas>
       <div class="wrap g">
         <div>
-          <h1>Trayecto México</h1>
+          <span class="eyebrow"><i></i> Consultoría de software · <em id="rota">Planificación</em></span>
+          <h1>Trayecto <span class="grad">México</span></h1>
           <p class="lead"><b>Estimamos, organizamos y damos seguimiento a tu trayectoria segura en México.</b></p>
           <p class="apoyo">Consultoría especializada en dirección, planificación, estimación y control de proyectos de software.</p>
           <div class="btns">
