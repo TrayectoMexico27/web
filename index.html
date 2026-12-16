@@ -8,13 +8,15 @@
   <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
-  <div id="progreso" aria-hidden="true"></div>
+
+  <!-- Barra de progreso superior -->
+  <div id="progreso" class="progreso"></div>
 
   <!-- ===== HEADER FIJO ===== -->
   <header class="header">
     <div class="wrap nav">
       <a class="brand" href="#/inicio">
-        <img src="img/logo.jpg" alt="Logotipo Trayecto México">
+        <img src="img/solo.jpg" alt="Logotipo Trayecto México">
         Trayecto México
       </a>
 
@@ -57,13 +59,17 @@
 
     <!-- ========== PANTALLA: INICIO ========== -->
     <section class="screen hero" id="inicio" data-screen="inicio">
-      <canvas id="red" aria-hidden="true"></canvas>
+
+      <!-- Red de nodos animada (canvas) -->
+      <canvas id="red" class="red" aria-hidden="true"></canvas>
+
       <div class="wrap g">
         <div>
-          <span class="eyebrow"><i></i> Consultoría de software · <em id="rota">Planificación</em></span>
           <h1>Trayecto <span class="grad">México</span></h1>
-          <p class="lead"><b>Estimamos, organizamos y damos seguimiento a tu trayectoria segura en México.</b></p>
-          <p class="apoyo">Consultoría especializada en dirección, planificación, estimación y control de proyectos de software.</p>
+          <p class="lead">
+            <b>Estimamos, organizamos y damos seguimiento a tu trayectoria segura en México.</b><br>
+            Especialistas en <span id="rota">Planificación</span> de proyectos de software.
+          </p>
           <div class="btns">
             <a class="btn p" href="#/servicios">Conoce nuestros servicios</a>
             <a class="btn s" href="#/contacto">Solicitar consultoría</a>
@@ -142,29 +148,71 @@
       </div>
     </section>
 
-    <!-- ========== PANTALLA: SERVICIOS (ÍNDICE) ========== -->
+    <!-- ========== PANTALLA: SERVICIOS (IMÁGENES COMPLETAS) ========== -->
     <section class="screen alt" id="servicios" data-screen="servicios">
       <div class="wrap">
         <div class="bar"></div>
         <h2>Servicios</h2>
         <p class="lead">10 servicios especializados para tu trayectoria segura.</p>
 
-        <div class="idx">
-          <a href="#/servicio-1"><span class="ico">📋</span><span><b>1.</b> Consultoría para la gestión de proyectos de software</span></a>
-          <a href="#/servicio-2"><span class="ico">🎯</span><span><b>2.</b> Definición del alcance del proyecto</span></a>
-          <a href="#/servicio-3"><span class="ico">🗓️</span><span><b>3.</b> Planificación de proyectos de software</span></a>
-          <a href="#/servicio-4"><span class="ico">🧮</span><span><b>4.</b> Estimación de puntos de función</span></a>
-          <a href="#/servicio-5"><span class="ico">⏱️</span><span><b>5.</b> Estimación de tiempos</span></a>
-          <a href="#/servicio-6"><span class="ico">💰</span><span><b>6.</b> Estimación y administración de costos</span></a>
-          <a href="#/servicio-7"><span class="ico">👥</span><span><b>7.</b> Gestión de recursos humanos y tecnológicos</span></a>
-          <a href="#/servicio-8"><span class="ico">📈</span><span><b>8.</b> Seguimiento y monitoreo de proyectos</span></a>
-          <a href="#/servicio-9"><span class="ico">✅</span><span><b>9.</b> Gestión de calidad del proyecto</span></a>
-          <a href="#/servicio-10"><span class="ico">🔍</span><span><b>10.</b> Auditoría, evaluación y cierre de proyectos</span></a>
+        <div class="srv-cards">
+
+          <a class="srv-card" href="#/servicio-1">
+            <div class="srv-img"><img src="img/servicio-1.png" alt="Consultoría para la gestión de proyectos de software"></div>
+            <div class="srv-info">Servicio <b>1</b></div>
+          </a>
+
+          <a class="srv-card" href="#/servicio-2">
+            <div class="srv-img"><img src="img/servicio-2.png" alt="Definición del alcance del proyecto"></div>
+            <div class="srv-info">Servicio <b>2</b></div>
+          </a>
+
+          <a class="srv-card" href="#/servicio-3">
+            <div class="srv-img"><img src="img/servicio-3.png" alt="Planificación de proyectos de software"></div>
+            <div class="srv-info">Servicio <b>3</b></div>
+          </a>
+
+          <a class="srv-card" href="#/servicio-4">
+            <div class="srv-img"><img src="img/servicio-4.png" alt="Estimación de puntos de función"></div>
+            <div class="srv-info">Servicio <b>4</b></div>
+          </a>
+
+          <a class="srv-card" href="#/servicio-5">
+            <div class="srv-img"><img src="img/servicio-5.png" alt="Estimación de tiempos"></div>
+            <div class="srv-info">Servicio <b>5</b></div>
+          </a>
+
+          <a class="srv-card" href="#/servicio-6">
+            <div class="srv-img"><img src="img/servicio-6.png" alt="Estimación y administración de costos"></div>
+            <div class="srv-info">Servicio <b>6</b></div>
+          </a>
+
+          <a class="srv-card" href="#/servicio-7">
+            <div class="srv-img"><img src="img/servicio-7.png" alt="Gestión de recursos humanos y tecnológicos"></div>
+            <div class="srv-info">Servicio <b>7</b></div>
+          </a>
+
+          <a class="srv-card" href="#/servicio-8">
+            <div class="srv-img"><img src="img/servicio-8.png" alt="Seguimiento y monitoreo de proyectos"></div>
+            <div class="srv-info">Servicio <b>8</b></div>
+          </a>
+
+          <a class="srv-card" href="#/servicio-9">
+            <div class="srv-img"><img src="img/servicio-9.png" alt="Gestión de calidad del proyecto"></div>
+            <div class="srv-info">Servicio <b>9</b></div>
+          </a>
+
+          <a class="srv-card" href="#/servicio-10">
+            <div class="srv-img"><img src="img/servicio-10.png" alt="Auditoría, evaluación y cierre de proyectos"></div>
+            <div class="srv-info">Servicio <b>10</b></div>
+          </a>
+
         </div>
       </div>
     </section>
 
     <!-- ========== PANTALLAS INDIVIDUALES DE SERVICIOS ========== -->
+
     <!-- 1 -->
     <section class="screen" id="servicio-1" data-screen="servicio-1">
       <div class="wrap">
@@ -172,15 +220,15 @@
         <div class="bar"></div>
         <h2>1. Consultoría para la gestión de proyectos de software</h2>
         <div class="srv-grid">
-          <div class="srv-block"><h4>Descripción general</h4><p>Acompañamiento estratégico para dirigir, planificar y controlar proyectos de desarrollo de software, alineando los objetivos del negocio con la ejecución técnica del equipo.</p></div>
-          <div class="srv-block"><h4>Objetivo</h4><p>Garantizar que los proyectos de software se ejecuten con orden, claridad y control, cumpliendo tiempos, costos y calidad.</p></div>
-          <div class="srv-block"><h4>Problemáticas que atiende</h4><p>Proyectos sin dirección, retrasos, sobrecostos, desorganización del equipo y falta de visibilidad del avance.</p></div>
-          <div class="srv-block"><h4>Alcance</h4><p>Desde la conceptualización hasta el cierre del proyecto, con seguimiento continuo y comunicación con el cliente.</p></div>
-          <div class="srv-block"><h4>Actividades principales</h4><p>Diagnóstico inicial, definición de roles, plan de trabajo, reuniones de seguimiento, reportes de avance y control de cambios.</p></div>
-          <div class="srv-block"><h4>Metodologías y técnicas</h4><p>PMBOK, Scrum, Kanban, gestión de interesados, gestión de riesgos y control integrado de cambios.</p></div>
-          <div class="srv-block"><h4>Herramientas tecnológicas</h4><p>Jira, Trello, Microsoft Project, Notion, Google Workspace.</p></div>
-          <div class="srv-block"><h4>Productos entregables</h4><p>Plan de proyecto, matriz de interesados, cronograma, reportes de avance y acta de cierre.</p></div>
-          <div class="srv-block"><h4>Beneficios esperados</h4><p>Mayor control del proyecto, reducción de riesgos, comunicación clara y cumplimiento de objetivos.</p></div>
+          <div class="srv-block"><h4>Descripción general</h4><p>Consultoría especializada que brinda acompañamiento estratégico en la dirección de proyectos de software, guiando a tu equipo desde la idea hasta la ejecución con orden y visión de negocio.</p></div>
+          <div class="srv-block"><h4>Objetivo</h4><p>Orientar la toma de decisiones para asegurar que tus proyectos avancen con orden, claridad y cumplan sus metas.</p></div>
+          <div class="srv-block"><h4>Problemáticas que atiende</h4><p>Falta de planeación, desorganización y desconocimiento técnico que provocan retrasos y sobrecostos en tus proyectos.</p></div>
+          <div class="srv-block"><h4>Alcance</h4><p>Diagnóstico inicial y definición de la estrategia de gestión del proyecto.</p></div>
+          <div class="srv-block"><h4>Actividades principales</h4><p>Diagnóstico organizacional, definición de estrategia, matrices de selección de proyectos y recomendaciones de mejora.</p></div>
+          <div class="srv-block"><h4>Metodologías y técnicas</h4><p>PMBOK y marcos ágiles.</p></div>
+          <div class="srv-block"><h4>Herramientas tecnológicas</h4><p>Matrices de priorización y tableros de control.</p></div>
+          <div class="srv-block"><h4>Productos entregables</h4><p>Matriz de selección de proyectos, informe de diagnóstico y plan de consultoría.</p></div>
+          <div class="srv-block"><h4>Beneficios esperados</h4><p>Claridad en la toma de decisiones, reducción de riesgos y proyectos mejor encaminados.</p></div>
         </div>
       </div>
     </section>
@@ -192,15 +240,15 @@
         <div class="bar"></div>
         <h2>2. Definición del alcance del proyecto</h2>
         <div class="srv-grid">
-          <div class="srv-block"><h4>Descripción general</h4><p>Delimitación clara de lo que incluye y no incluye el proyecto, estableciendo entregables, límites y criterios de aceptación.</p></div>
-          <div class="srv-block"><h4>Objetivo</h4><p>Evitar ambigüedades y cambios no controlados que afecten tiempos, costos y calidad.</p></div>
-          <div class="srv-block"><h4>Problemáticas que atiende</h4><p>Proyectos con alcance difuso, cambios constantes, expectativas encontradas y entregables poco claros.</p></div>
-          <div class="srv-block"><h4>Alcance</h4><p>Definición de objetivos, entregables, supuestos, exclusiones y criterios de aceptación del proyecto.</p></div>
-          <div class="srv-block"><h4>Actividades principales</h4><p>Entrevistas con el cliente, análisis de necesidades, redacción del alcance y validación con los interesados.</p></div>
-          <div class="srv-block"><h4>Metodologías y técnicas</h4><p>Declaración de alcance, EDT/WBS, historias de usuario, criterios de aceptación.</p></div>
-          <div class="srv-block"><h4>Herramientas tecnológicas</h4><p>Google Docs, Confluence, Miro, Notion.</p></div>
-          <div class="srv-block"><h4>Productos entregables</h4><p>Documento de alcance, EDT/WBS, acta de constitución y matriz de criterios de aceptación.</p></div>
-          <div class="srv-block"><h4>Beneficios esperados</h4><p>Claridad total del proyecto, menor riesgo de cambios no controlados y mejor planeación.</p></div>
+          <div class="srv-block"><h4>Descripción general</h4><p>Servicio enfocado en delimitar con precisión qué incluye y qué no incluye tu proyecto de software, evitando malentendidos y cambios no controlados.</p></div>
+          <div class="srv-block"><h4>Objetivo</h4><p>Establecer límites claros para evitar cambios no controlados y expectativas irreales.</p></div>
+          <div class="srv-block"><h4>Problemáticas que atiende</h4><p>Proyectos que crecen sin control, requisitos ambiguos y clientes insatisfechos por entregas que no corresponden a lo esperado.</p></div>
+          <div class="srv-block"><h4>Alcance</h4><p>Identificación de interesados, levantamiento de requisitos y formalización del alcance.</p></div>
+          <div class="srv-block"><h4>Actividades principales</h4><p>Entrevistas con interesados, talleres de requisitos, elaboración del acta de constitución y validación del alcance.</p></div>
+          <div class="srv-block"><h4>Metodologías y técnicas</h4><p>Levantamiento de requisitos y gestión del alcance según PMBOK.</p></div>
+          <div class="srv-block"><h4>Herramientas tecnológicas</h4><p>Plantillas de acta de constitución y matrices de trazabilidad.</p></div>
+          <div class="srv-block"><h4>Productos entregables</h4><p>Acta de constitución del proyecto y documento de alcance validado.</p></div>
+          <div class="srv-block"><h4>Beneficios esperados</h4><p>Expectativas alineadas, menos cambios imprevistos y una base sólida para planificar.</p></div>
         </div>
       </div>
     </section>
@@ -212,15 +260,15 @@
         <div class="bar"></div>
         <h2>3. Planificación de proyectos de software</h2>
         <div class="srv-grid">
-          <div class="srv-block"><h4>Descripción general</h4><p>Estructuración ordenada de actividades, recursos y tiempos para ejecutar el proyecto de software con éxito.</p></div>
-          <div class="srv-block"><h4>Objetivo</h4><p>Establecer un plan realista que guíe la ejecución y permita medir el avance del proyecto.</p></div>
-          <div class="srv-block"><h4>Problemáticas que atiende</h4><p>Proyectos sin plan, actividades desordenadas, plazos incumplidos y recursos mal asignados.</p></div>
-          <div class="srv-block"><h4>Alcance</h4><p>Cronograma, hitos, asignación de recursos, plan de comunicación y plan de riesgos.</p></div>
-          <div class="srv-block"><h4>Actividades principales</h4><p>Desglose de actividades, secuenciación, estimación, asignación de responsables y definición de hitos.</p></div>
-          <div class="srv-block"><h4>Metodologías y técnicas</h4><p>Diagrama de Gantt, ruta crítica (CPM), PERT, Scrum planning, Kanban.</p></div>
-          <div class="srv-block"><h4>Herramientas tecnológicas</h4><p>Microsoft Project, Jira, Trello, Asana, Planner.</p></div>
-          <div class="srv-block"><h4>Productos entregables</h4><p>Plan del proyecto, cronograma, diagrama de Gantt, matriz RACI y plan de comunicación.</p></div>
-          <div class="srv-block"><h4>Beneficios esperados</h4><p>Mayor previsibilidad, orden en la ejecución y cumplimiento de plazos.</p></div>
+          <div class="srv-block"><h4>Descripción general</h4><p>Servicio que estructura el plan completo de ejecución de un proyecto de software, dándole orden y dirección a cada etapa.</p></div>
+          <div class="srv-block"><h4>Objetivo</h4><p>Organizar actividades, recursos y tiempos para que el proyecto avance de forma ordenada.</p></div>
+          <div class="srv-block"><h4>Problemáticas que atiende</h4><p>Desorganización, falta de cronogramas realistas e improvisación que generan retrasos y reprocesos.</p></div>
+          <div class="srv-block"><h4>Alcance</h4><p>Elaboración del cronograma, asignación de recursos y definición de hitos.</p></div>
+          <div class="srv-block"><h4>Actividades principales</h4><p>Desglose de actividades (EDT), elaboración de cronograma con Diagrama de Gantt, definición de hitos y plan de recursos.</p></div>
+          <div class="srv-block"><h4>Metodologías y técnicas</h4><p>Planificación según PMBOK.</p></div>
+          <div class="srv-block"><h4>Herramientas tecnológicas</h4><p>Software de gestión de proyectos y plantillas de cronograma.</p></div>
+          <div class="srv-block"><h4>Productos entregables</h4><p>Cronograma del proyecto y diagrama de Gantt con calendario.</p></div>
+          <div class="srv-block"><h4>Beneficios esperados</h4><p>Visibilidad completa del proyecto, tiempos realistas y coordinación eficiente del equipo.</p></div>
         </div>
       </div>
     </section>
@@ -232,15 +280,15 @@
         <div class="bar"></div>
         <h2>4. Estimación de puntos de función</h2>
         <div class="srv-grid">
-          <div class="srv-block"><h4>Descripción general</h4><p>Medición del tamaño funcional del software a partir de los requisitos, para estimar esfuerzo y costo de forma objetiva.</p></div>
-          <div class="srv-block"><h4>Objetivo</h4><p>Proporcionar una base técnica y medible para estimar tiempos, costos y recursos del proyecto.</p></div>
-          <div class="srv-block"><h4>Problemáticas que atiende</h4><p>Estimaciones basadas en intuición, sobrecostos y desviaciones por falta de medición objetiva.</p></div>
-          <div class="srv-block"><h4>Alcance</h4><p>Análisis de funciones del sistema, entradas, salidas, consultas y archivos lógicos.</p></div>
-          <div class="srv-block"><h4>Actividades principales</h4><p>Identificación de funciones, clasificación, cálculo de puntos de función y conversión a esfuerzo.</p></div>
-          <div class="srv-block"><h4>Metodologías y técnicas</h4><p>IFPUG, COSMIC, análisis de puntos de caso de uso.</p></div>
-          <div class="srv-block"><h4>Herramientas tecnológicas</h4><p>Hojas de cálculo, herramientas de estimación, plantillas de conteo.</p></div>
-          <div class="srv-block"><h4>Productos entregables</h4><p>Reporte de puntos de función y estimación de esfuerzo.</p></div>
-          <div class="srv-block"><h4>Beneficios esperados</h4><p>Estimaciones objetivas y defendibles, mejor planeación de costos y tiempos.</p></div>
+          <div class="srv-block"><h4>Descripción general</h4><p>Servicio técnico que calcula el tamaño funcional del software mediante la métrica de Puntos de Función IFPUG, con sustento técnico real.</p></div>
+          <div class="srv-block"><h4>Objetivo</h4><p>Proporcionar estimaciones objetivas y respaldadas técnicamente para esfuerzo, tiempo y costo.</p></div>
+          <div class="srv-block"><h4>Problemáticas que atiende</h4><p>Estimaciones “al aventón”, presupuestos inflados o insuficientes y falta de sustento técnico en las decisiones de inversión.</p></div>
+          <div class="srv-block"><h4>Alcance</h4><p>Análisis de requisitos funcionales y cálculo de puntos de función no ajustados y ajustados.</p></div>
+          <div class="srv-block"><h4>Actividades principales</h4><p>Identificación de funciones, clasificación de componentes, cálculo de puntos y documentación de supuestos.</p></div>
+          <div class="srv-block"><h4>Metodologías y técnicas</h4><p>IFPUG.</p></div>
+          <div class="srv-block"><h4>Herramientas tecnológicas</h4><p>Herramientas de cálculo de puntos de función y hojas de estimación.</p></div>
+          <div class="srv-block"><h4>Productos entregables</h4><p>Informe de estimación de puntos de función con su respectivo sustento técnico.</p></div>
+          <div class="srv-block"><h4>Beneficios esperados</h4><p>Presupuestos justos y claros, estimaciones confiables y transparencia en los costos.</p></div>
         </div>
       </div>
     </section>
@@ -252,15 +300,15 @@
         <div class="bar"></div>
         <h2>5. Estimación de tiempos</h2>
         <div class="srv-grid">
-          <div class="srv-block"><h4>Descripción general</h4><p>Cálculo de la duración de las actividades y del proyecto completo, considerando recursos y dependencias.</p></div>
-          <div class="srv-block"><h4>Objetivo</h4><p>Determinar plazos realistas y confiables para la ejecución del proyecto.</p></div>
-          <div class="srv-block"><h4>Problemáticas que atiende</h4><p>Plazos incumplidos, promesas de entrega poco realistas y cuellos de botella.</p></div>
-          <div class="srv-block"><h4>Alcance</h4><p>Duración por actividad, hitos, ruta crítica y holguras.</p></div>
-          <div class="srv-block"><h4>Actividades principales</h4><p>Análisis de actividades, estimación por analogía, paramétrica y por tres valores (PERT).</p></div>
-          <div class="srv-block"><h4>Metodologías y técnicas</h4><p>PERT, CPM, estimación por analogía, juicio experto.</p></div>
-          <div class="srv-block"><h4>Herramientas tecnológicas</h4><p>Microsoft Project, Excel, Jira, Planner.</p></div>
-          <div class="srv-block"><h4>Productos entregables</h4><p>Informe de estimación de tiempos y cronograma preliminar.</p></div>
-          <div class="srv-block"><h4>Beneficios esperados</h4><p>Plazos confiables, mejor coordinación del equipo y menor estrés operativo.</p></div>
+          <div class="srv-block"><h4>Descripción general</h4><p>Servicio que determina la duración realista de un proyecto de software con base en métricas objetivas, no en suposiciones.</p></div>
+          <div class="srv-block"><h4>Objetivo</h4><p>Establecer plazos alcanzables que permitan planificar entregas y recursos con certeza.</p></div>
+          <div class="srv-block"><h4>Problemáticas que atiende</h4><p>Retrasos crónicos, promesas de entrega incumplidas y falta de correlación entre esfuerzo y tiempo.</p></div>
+          <div class="srv-block"><h4>Alcance</h4><p>Cálculo de tiempos por actividad, definición de holguras y estimación de la duración total del proyecto.</p></div>
+          <div class="srv-block"><h4>Actividades principales</h4><p>Análisis de esfuerzo, cálculo de productividad, aplicación de márgenes de contingencia y validación de plazos.</p></div>
+          <div class="srv-block"><h4>Metodologías y técnicas</h4><p>Estimación basada en puntos de función y datos históricos.</p></div>
+          <div class="srv-block"><h4>Herramientas tecnológicas</h4><p>Herramientas de cronometraje y plantillas de estimación.</p></div>
+          <div class="srv-block"><h4>Productos entregables</h4><p>Informe de estimación de tiempos con escenarios y supuestos.</p></div>
+          <div class="srv-block"><h4>Beneficios esperados</h4><p>Plazos realistas, entregas puntuales y mejor planeación de recursos.</p></div>
         </div>
       </div>
     </section>
@@ -272,15 +320,15 @@
         <div class="bar"></div>
         <h2>6. Estimación y administración de costos</h2>
         <div class="srv-grid">
-          <div class="srv-block"><h4>Descripción general</h4><p>Cálculo y control del presupuesto del proyecto, considerando recursos humanos, tecnológicos y operativos.</p></div>
-          <div class="srv-block"><h4>Objetivo</h4><p>Establecer un presupuesto realista y controlar las desviaciones durante todo el proyecto.</p></div>
-          <div class="srv-block"><h4>Problemáticas que atiende</h4><p>Sobrecostos, presupuestos incompletos, gastos no previstos y falta de control financiero.</p></div>
-          <div class="srv-block"><h4>Alcance</h4><p>Costos de personal, licencias, infraestructura, contingencias y reservas.</p></div>
-          <div class="srv-block"><h4>Actividades principales</h4><p>Estimación de costos por actividad, definición de presupuesto, control de gastos y reportes financieros.</p></div>
-          <div class="srv-block"><h4>Metodologías y técnicas</h4><p>Estimación paramétrica, ascendente, valor ganado (EVM), análisis de reservas.</p></div>
-          <div class="srv-block"><h4>Herramientas tecnológicas</h4><p>Excel, Google Sheets, software de contabilidad, Jira + plugins de costos.</p></div>
-          <div class="srv-block"><h4>Productos entregables</h4><p>Presupuesto detallado, informe de costos y reportes de valor ganado.</p></div>
-          <div class="srv-block"><h4>Beneficios esperados</h4><p>Control financiero del proyecto, reducción de sobrecostos y mayor rentabilidad.</p></div>
+          <div class="srv-block"><h4>Descripción general</h4><p>Servicio que calcula y gestiona el presupuesto de tu proyecto de software de principio a fin, cuidando tu inversión.</p></div>
+          <div class="srv-block"><h4>Objetivo</h4><p>Garantizar que el proyecto se mantenga dentro del presupuesto aprobado sin sacrificar calidad.</p></div>
+          <div class="srv-block"><h4>Problemáticas que atiende</h4><p>Sobrecostos, falta de control del gasto e incertidumbre sobre cuánto costará realmente el proyecto.</p></div>
+          <div class="srv-block"><h4>Alcance</h4><p>Estimación de costos, elaboración del presupuesto y control del gasto durante la ejecución.</p></div>
+          <div class="srv-block"><h4>Actividades principales</h4><p>Estimación de costos por recurso, elaboración del presupuesto base, seguimiento del gasto real y análisis de variaciones.</p></div>
+          <div class="srv-block"><h4>Metodologías y técnicas</h4><p>Gestión de costos según PMBOK.</p></div>
+          <div class="srv-block"><h4>Herramientas tecnológicas</h4><p>Hojas de cálculo, software de contabilidad de proyectos y reportes financieros.</p></div>
+          <div class="srv-block"><h4>Productos entregables</h4><p>Presupuesto del proyecto, plan de gestión de costos y reportes de seguimiento.</p></div>
+          <div class="srv-block"><h4>Beneficios esperados</h4><p>Control financiero, presupuestos transparentes y protección de la inversión.</p></div>
         </div>
       </div>
     </section>
@@ -292,15 +340,15 @@
         <div class="bar"></div>
         <h2>7. Gestión de recursos humanos y tecnológicos</h2>
         <div class="srv-grid">
-          <div class="srv-block"><h4>Descripción general</h4><p>Planeación y administración del equipo de trabajo y de las herramientas tecnológicas necesarias para el proyecto.</p></div>
-          <div class="srv-block"><h4>Objetivo</h4><p>Asegurar que el equipo y la infraestructura adecuados estén disponibles en el momento correcto.</p></div>
-          <div class="srv-block"><h4>Problemáticas que atiende</h4><p>Equipos sobrecargados, falta de perfiles, recursos tecnológicos insuficientes y cuellos de botella.</p></div>
-          <div class="srv-block"><h4>Alcance</h4><p>Asignación de roles, matriz de habilidades, plan de capacidad y plan de infraestructura.</p></div>
-          <div class="srv-block"><h4>Actividades principales</h4><p>Definición de perfiles, asignación de responsabilidades, nivelación de carga y plan de herramientas.</p></div>
-          <div class="srv-block"><h4>Metodologías y técnicas</h4><p>Matriz RACI, gestión de capacidad, planificación de recursos, análisis de competencias.</p></div>
-          <div class="srv-block"><h4>Herramientas tecnológicas</h4><p>Jira, Trello, Planner, hojas de cálculo, herramientas de RRHH.</p></div>
-          <div class="srv-block"><h4>Productos entregables</h4><p>Matriz RACI, plan de recursos y plan de herramientas tecnológicas.</p></div>
-          <div class="srv-block"><h4>Beneficios esperados</h4><p>Equipos balanceados, uso eficiente de recursos y mayor productividad.</p></div>
+          <div class="srv-block"><h4>Descripción general</h4><p>Servicio que administra el talento y la infraestructura tecnológica necesarios para ejecutar tu proyecto con el equipo correcto.</p></div>
+          <div class="srv-block"><h4>Objetivo</h4><p>Asegurar que el equipo correcto y las herramientas adecuadas estén disponibles en el momento oportuno.</p></div>
+          <div class="srv-block"><h4>Problemáticas que atiende</h4><p>Escasez de personal calificado, mala asignación de roles y falta de infraestructura tecnológica adecuada.</p></div>
+          <div class="srv-block"><h4>Alcance</h4><p>Definición de roles, asignación de responsabilidades y gestión de recursos tecnológicos.</p></div>
+          <div class="srv-block"><h4>Actividades principales</h4><p>Elaboración del organigrama, definición de la matriz RACI, asignación de recursos y gestión de herramientas.</p></div>
+          <div class="srv-block"><h4>Metodologías y técnicas</h4><p>Gestión de recursos según PMBOK.</p></div>
+          <div class="srv-block"><h4>Herramientas tecnológicas</h4><p>Organigramas, matriz RACI y software de gestión de recursos.</p></div>
+          <div class="srv-block"><h4>Productos entregables</h4><p>Organigrama del proyecto, matriz RACI y plan de recursos.</p></div>
+          <div class="srv-block"><h4>Beneficios esperados</h4><p>Equipo alineado, responsabilidades claras y recursos tecnológicos disponibles.</p></div>
         </div>
       </div>
     </section>
@@ -312,15 +360,15 @@
         <div class="bar"></div>
         <h2>8. Seguimiento y monitoreo de proyectos</h2>
         <div class="srv-grid">
-          <div class="srv-block"><h4>Descripción general</h4><p>Supervisión continua del avance del proyecto para detectar desviaciones y tomar decisiones oportunas.</p></div>
-          <div class="srv-block"><h4>Objetivo</h4><p>Mantener visibilidad del avance, riesgos y cambios del proyecto durante toda su ejecución.</p></div>
-          <div class="srv-block"><h4>Problemáticas que atiende</h4><p>Falta de visibilidad, retrasos detectados tarde, desviaciones sin control y problemas de comunicación.</p></div>
-          <div class="srv-block"><h4>Alcance</h4><p>Indicadores de avance, reuniones de seguimiento, reportes periódicos y control de desviaciones.</p></div>
-          <div class="srv-block"><h4>Actividades principales</h4><p>Definición de KPIs, reuniones semanales, elaboración de reportes, análisis de desviaciones y acciones correctivas.</p></div>
-          <div class="srv-block"><h4>Metodologías y técnicas</h4><p>Valor ganado (EVM), tableros Kanban, Scrum daily meetings, semáforos de avance.</p></div>
-          <div class="srv-block"><h4>Herramientas tecnológicas</h4><p>Jira, Trello, Microsoft Project, Power BI, Google Data Studio.</p></div>
-          <div class="srv-block"><h4>Productos entregables</h4><p>Tablero de avance, reportes semanales y registro de desviaciones.</p></div>
-          <div class="srv-block"><h4>Beneficios esperados</h4><p>Decisiones oportunas, transparencia en el avance y reducción de retrasos.</p></div>
+          <div class="srv-block"><h4>Descripción general</h4><p>Servicio que vigila el avance de tu proyecto en tiempo real para detectar desviaciones a tiempo y tomar decisiones oportunas.</p></div>
+          <div class="srv-block"><h4>Objetivo</h4><p>Mantener el control del proyecto mediante el monitoreo continuo del progreso, los riesgos y los cambios.</p></div>
+          <div class="srv-block"><h4>Problemáticas que atiende</h4><p>Falta de visibilidad del avance, problemas que se detectan tarde e incertidumbre sobre el estado real del proyecto.</p></div>
+          <div class="srv-block"><h4>Alcance</h4><p>Seguimiento del cronograma, control de riesgos y gestión de cambios.</p></div>
+          <div class="srv-block"><h4>Actividades principales</h4><p>Actualización de tableros de seguimiento, elaboración de reportes de avance, identificación de desviaciones y propuesta de acciones correctivas.</p></div>
+          <div class="srv-block"><h4>Metodologías y técnicas</h4><p>Seguimiento y control según PMBOK.</p></div>
+          <div class="srv-block"><h4>Herramientas tecnológicas</h4><p>Tableros de control, reportes de avance y software de monitoreo.</p></div>
+          <div class="srv-block"><h4>Productos entregables</h4><p>Tablero de seguimiento y reportes de avance periódicos.</p></div>
+          <div class="srv-block"><h4>Beneficios esperados</h4><p>Visibilidad constante, detección temprana de problemas y control efectivo del proyecto.</p></div>
         </div>
       </div>
     </section>
@@ -332,15 +380,15 @@
         <div class="bar"></div>
         <h2>9. Gestión de calidad del proyecto</h2>
         <div class="srv-grid">
-          <div class="srv-block"><h4>Descripción general</h4><p>Aseguramiento de que los entregables y procesos del proyecto cumplan con los estándares de calidad definidos.</p></div>
-          <div class="srv-block"><h4>Objetivo</h4><p>Garantizar que el producto final cumpla con las expectativas y requisitos del cliente.</p></div>
-          <div class="srv-block"><h4>Problemáticas que atiende</h4><p>Entregables defectuosos, reprocesos, insatisfacción del cliente y falta de estándares.</p></div>
-          <div class="srv-block"><h4>Alcance</h4><p>Plan de calidad, criterios de aceptación, pruebas y auditorías internas.</p></div>
-          <div class="srv-block"><h4>Actividades principales</h4><p>Definición de estándares, revisiones, pruebas, auditorías y acciones correctivas.</p></div>
-          <div class="srv-block"><h4>Metodologías y técnicas</h4><p>ISO 9001, CMMI, pruebas unitarias, de integración y de aceptación.</p></div>
-          <div class="srv-block"><h4>Herramientas tecnológicas</h4><p>SonarQube, Selenium, TestRail, Jira, hojas de control de calidad.</p></div>
-          <div class="srv-block"><h4>Productos entregables</h4><p>Plan de calidad, reportes de pruebas y registro de no conformidades.</p></div>
-          <div class="srv-block"><h4>Beneficios esperados</h4><p>Entregables de calidad, menor reproceso y mayor satisfacción del cliente.</p></div>
+          <div class="srv-block"><h4>Descripción general</h4><p>Servicio que asegura que los entregables de tu proyecto cumplan con los estándares de calidad definidos, para que recibas un producto confiable.</p></div>
+          <div class="srv-block"><h4>Objetivo</h4><p>Garantizar que el software y los documentos producidos sean confiables, completos y útiles.</p></div>
+          <div class="srv-block"><h4>Problemáticas que atiende</h4><p>Defectos, falta de estándares y entrega de productos que no cumplen las expectativas del cliente.</p></div>
+          <div class="srv-block"><h4>Alcance</h4><p>Planificación del aseguramiento de calidad, control de calidad y gestión de defectos.</p></div>
+          <div class="srv-block"><h4>Actividades principales</h4><p>Elaboración del plan de calidad, ejecución de revisiones y pruebas, registro de defectos y seguimiento de correcciones.</p></div>
+          <div class="srv-block"><h4>Metodologías y técnicas</h4><p>Aseguramiento y control de calidad según PMBOK.</p></div>
+          <div class="srv-block"><h4>Herramientas tecnológicas</h4><p>Cronogramas de calidad, diagramas de Gantt y métricas de defectos.</p></div>
+          <div class="srv-block"><h4>Productos entregables</h4><p>Cronograma de aseguramiento y control de calidad, diagrama de Gantt de actividades de calidad y control de métricas y defectos.</p></div>
+          <div class="srv-block"><h4>Beneficios esperados</h4><p>Entregables confiables, menos defectos y satisfacción del cliente.</p></div>
         </div>
       </div>
     </section>
@@ -352,25 +400,25 @@
         <div class="bar"></div>
         <h2>10. Auditoría, evaluación y cierre de proyectos</h2>
         <div class="srv-grid">
-          <div class="srv-block"><h4>Descripción general</h4><p>Revisión final del proyecto para evaluar resultados, documentar lecciones aprendidas y formalizar el cierre.</p></div>
-          <div class="srv-block"><h4>Objetivo</h4><p>Verificar el cumplimiento de objetivos, entregar formalmente el proyecto y generar aprendizaje organizacional.</p></div>
-          <div class="srv-block"><h4>Problemáticas que atiende</h4><p>Proyectos sin cierre formal, lecciones no documentadas y entregas sin validación.</p></div>
-          <div class="srv-block"><h4>Alcance</h4><p>Auditoría de entregables, evaluación de resultados, acta de cierre y lecciones aprendidas.</p></div>
-          <div class="srv-block"><h4>Actividades principales</h4><p>Revisión documental, entrevistas, evaluación de indicadores, redacción de informe final y acta de cierre.</p></div>
-          <div class="srv-block"><h4>Metodologías y técnicas</h4><p>Auditoría de proyectos, análisis post-mortem, evaluación de resultados, lecciones aprendidas.</p></div>
-          <div class="srv-block"><h4>Herramientas tecnológicas</h4><p>Excel, Confluence, plantillas de cierre, herramientas de encuestas.</p></div>
-          <div class="srv-block"><h4>Productos entregables</h4><p>Informe de auditoría, informe de evaluación y cierre, acta de entrega y lecciones aprendidas.</p></div>
-          <div class="srv-block"><h4>Beneficios esperados</h4><p>Cierre formal del proyecto, aprendizaje documentado y mejora continua para futuros proyectos.</p></div>
+          <div class="srv-block"><h4>Descripción general</h4><p>Servicio que evalúa el resultado final de tu proyecto y lo cierra formalmente, dejando todo documentado y ordenado.</p></div>
+          <div class="srv-block"><h4>Objetivo</h4><p>Verificar el cumplimiento de los objetivos, documentar lecciones aprendidas y cerrar ordenadamente el proyecto.</p></div>
+          <div class="srv-block"><h4>Problemáticas que atiende</h4><p>Cierre improvisado, falta de evaluación del éxito del proyecto y pérdida de conocimiento organizacional.</p></div>
+          <div class="srv-block"><h4>Alcance</h4><p>Auditoría del proyecto, evaluación de resultados y cierre formal con documentación.</p></div>
+          <div class="srv-block"><h4>Actividades principales</h4><p>Auditoría de cumplimiento, evaluación de resultados, elaboración del informe de cierre y documentación de lecciones aprendidas.</p></div>
+          <div class="srv-block"><h4>Metodologías y técnicas</h4><p>Auditoría y cierre según PMBOK.</p></div>
+          <div class="srv-block"><h4>Herramientas tecnológicas</h4><p>Listas de verificación, informes de evaluación y plantillas de cierre.</p></div>
+          <div class="srv-block"><h4>Productos entregables</h4><p>Informe de evaluación y cierre del proyecto.</p></div>
+          <div class="srv-block"><h4>Beneficios esperados</h4><p>Cierre ordenado, aprendizaje organizacional y rendición de cuentas transparente.</p></div>
         </div>
       </div>
     </section>
 
-    <!-- ========== PANTALLA: PAQUETES ========== -->
+  <!-- ========== PANTALLA: PAQUETES ========== -->
     <section class="screen" id="paquetes" data-screen="paquetes">
       <div class="wrap">
         <div class="bar"></div>
-        <h2>Paquetes</h2>
-        <p class="lead">Elige el nivel de acompañamiento que necesitas.</p>
+        <h2>Paquetes de servicios</h2>
+        <p class="lead">En TRAYECTO MÉXICO contamos con 10 servicios en paquetes que incluyen, dependiendo la fase del proyecto que se requieran, de manera que se pueda contratar según lo que necesita o acompañe en todo su trayecto. Los paquetes con los que se cuentan son los siguientes:</p>
 
         <div class="grid">
           <div class="card pk">
@@ -378,8 +426,8 @@
             <h3>Trayecto Inicial</h3>
             <p class="big">Para decidir, delimitar y planear</p>
             <p><b>Servicios incluidos:</b> 1, 2 y 3.</p>
-            <p><b>Ideal para:</b> organizaciones con varias ideas de software o con una idea sin definir.</p>
-            <p><b>Entregables:</b> proyecto seleccionado, Acta de Constitución, plan del proyecto y diagrama de Gantt.</p>
+            <p><b>Ideal para:</b> organizaciones con varias ideas de software o con una idea sin definir, que necesitan decidir qué construir, delimitarlo y planearlo.</p>
+            <p><b>Entregables principales:</b> proyecto seleccionado, Acta de Constitución, plan del proyecto y diagrama de Gantt.</p>
           </div>
 
           <div class="card pk">
@@ -387,32 +435,32 @@
             <h3>Trayecto Intermedio</h3>
             <p class="big">Para saber cuánto costará y cuánto tardará</p>
             <p><b>Servicios incluidos:</b> 4, 5 y 6.</p>
-            <p><b>Ideal para:</b> empresas con alcance definido que requieren base técnica.</p>
-            <p><b>Entregables:</b> reporte de puntos de función, informe de estimación de tiempos y presupuesto detallado.</p>
+            <p><b>Ideal para:</b> empresas que ya tienen su alcance definido y requieren saber cuánto costará y cuánto tardará, con una base técnica.</p>
+            <p><b>Entregables principales:</b> reporte de puntos de función, informe de estimación de tiempos y presupuesto detallado.</p>
           </div>
 
           <div class="card pk">
             <span class="tag">Paquete 3</span>
             <h3>Trayecto Final</h3>
             <p class="big">Para organizar, seguir y controlar</p>
-            <p><b>Servicios incluidos:</b> 8 y 10.</p>
-            <p><b>Ideal para:</b> proyectos en planeación o ejecución que necesitan seguimiento y control.</p>
-            <p><b>Entregables:</b> tablero y reportes de avance, plan de calidad y registro de cambios.</p>
+            <p><b>Servicios incluidos:</b> 7, 8, 9 y 10.</p>
+            <p><b>Ideal para:</b> proyectos en planeación o ejecución que necesitan organizar al equipo, dar seguimiento y controlar riesgos, calidad y cambios.</p>
+            <p><b>Entregables principales:</b> organigrama, Matriz RACI, plan de recursos, tablero y reportes de avance, plan de calidad e informe de evaluación y cierre.</p>
           </div>
 
           <div class="card pk hot">
             <span class="tag">Paquete 4</span>
             <h3>Trayecto Completo</h3>
             <p class="big">De la primera idea al cierre</p>
-            <p><b>Servicios incluidos:</b> los 9 servicios.</p>
-            <p><b>Ideal para:</b> clientes que quieren acompañamiento integral.</p>
-            <p><b>Entregables:</b> todos los entregables del catálogo, incluido el informe de evaluación y cierre.</p>
+            <p><b>Servicios incluidos:</b> los 10 servicios.</p>
+            <p><b>Ideal para:</b> clientes que quieren ser acompañados desde la primera idea hasta el cierre del proyecto y su evaluación.</p>
+            <p><b>Entregables principales:</b> todos los entregables del catálogo, incluido el informe de evaluación y cierre.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ========== PANTALLA: METODOLOGÍA / PROCESO ========== -->
+    <!-- ========== PANTALLA: METODOLOGÍA ========== -->
     <section class="screen alt" id="metodologia" data-screen="metodologia">
       <div class="wrap">
         <div class="bar"></div>
@@ -452,12 +500,17 @@
         <p class="lead">Escríbenos y te respondemos a la brevedad.</p>
 
         <div class="two">
-          <form id="form-contacto" class="form" action="mailto:trayectomexicomx@gmail.com" method="post" enctype="text/plain">
+          <form id="form-contacto" class="form" action="https://formsubmit.co/trayectomexicomx@gmail.com" method="POST">
+            <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <input type="hidden" name="_subject" value="Nueva solicitud desde la web — Trayecto México">
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_next" value="https://trayectomexico27.github.io/web/#/contacto">
             <label>Nombre*
               <input type="text" name="nombre" required>
             </label>
             <label>Correo electrónico*
-              <input type="email" name="correo" required>
+              <input type="email" name="email" required>
             </label>
             <label>Empresa
               <input type="text" name="empresa">
@@ -482,7 +535,8 @@
               <textarea name="mensaje" rows="4" required></textarea>
             </label>
             <button type="submit" class="btn p">Enviar mensaje</button>
-            <p class="nota">Al enviar se abrirá tu correo con el mensaje prellenado hacia trayectomexicomx@gmail.com.</p>
+            <div id="form-estado" class="estado" role="status" aria-live="polite"></div>
+            <p class="nota">Tu mensaje llegará directo a nuestro equipo y te responderemos por correo.</p>
           </form>
 
           <div>
@@ -496,11 +550,22 @@
             <div class="card" style="margin-top:18px">
               <h3>Redes sociales</h3>
               <div class="redes">
-                <a href="#" aria-label="Instagram" title="Instagram">📷 Instagram</a>
-                <a href="#" aria-label="Facebook" title="Facebook">📘 Facebook</a>
-                <a href="#" aria-label="LinkedIn" title="LinkedIn">💼 LinkedIn</a>
+                <a href="https://www.instagram.com/trayectomexicomx"
+                   target="_blank" rel="noopener"
+                   aria-label="Instagram de Trayecto México" title="Instagram">
+                  📷 Instagram
+                </a>
+                <a href="https://www.facebook.com/share/1J2EYfXUg2/"
+                   target="_blank" rel="noopener"
+                   aria-label="Facebook de Trayecto México" title="Facebook">
+                  📘 Facebook
+                </a>
+                <a href="https://www.linkedin.com/in/trayecto-mexico-005840456"
+                   target="_blank" rel="noopener"
+                   aria-label="LinkedIn de Trayecto México" title="LinkedIn">
+                  💼 LinkedIn
+                </a>
               </div>
-              <p class="nota">Reemplaza los enlaces “#” por tus perfiles reales.</p>
             </div>
           </div>
         </div>
